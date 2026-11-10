@@ -4,12 +4,13 @@ tags: [map]
 ---
 # Map of Patterns
 
-Pattern notes I have written, grouped by topic in study order. A note is added here when it is created, so this page only lists what exists.
+Topics and subtopics I have explored, in study order. Each topic page lists its subtopics, and each subtopic page lists its pattern notes. Entries are added as I write notes.
 
-## Foundations
+## Topics
 
-**Analysis**
-
-## Arrays
-**Running aggregates**
-- [[Maximum Difference]]
+- [[Arrays]]
+- [[Patterns/Strings/Strings|Strings]]
+- [[Math]]
+- [[Binary Search]]
+- [[Stacks]]
+- [[Trees]]
