@@ -1,6 +1,6 @@
 # CSES Problem Set: My Solutions
 
-[![Build](https://github.com/Nihar-Shah2001/CSES-Problem-Set/actions/workflows/build.yml/badge.svg)](https://github.com/Nihar-Shah2001/CSES-Problem-Set/actions/workflows/build.yml)
+[![Build](https://github.com/Nihar-Shah2001/dsa-notes/actions/workflows/cses.yml/badge.svg)](https://github.com/Nihar-Shah2001/dsa-notes/actions/workflows/cses.yml)
 
 My C++17 solutions to the [CSES Problem Set](https://cses.fi/problemset/), a well-known collection of competitive-programming problems, worked through section by section.
 
