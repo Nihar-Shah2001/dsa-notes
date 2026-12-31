@@ -1,0 +1,12 @@
+name: CSES build
+on:
+  push:
+    paths: ['CSES/**', '.github/workflows/cses.yml']
+  pull_request:
+    paths: ['CSES/**', '.github/workflows/cses.yml']
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: make -C CSES
