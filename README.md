@@ -9,7 +9,7 @@ My C++17 solutions to the [CSES Problem Set](https://cses.fi/problemset/), a wel
 | Section | Solved |
 |---|---|
 | Introductory Problems | 24 / 24 |
-| Sorting and Searching | 12 / 35 |
+| Sorting and Searching | 11 / 35 |
 
 ## Introductory Problems
 
@@ -32,10 +32,10 @@ My C++17 solutions to the [CSES Problem Set](https://cses.fi/problemset/), a wel
 | 15 | [Creating Strings](https://cses.fi/problemset/task/1622) | [`creating_strings.cpp`](<Introductory Problems/creating_strings.cpp>) |
 | 16 | [Apple Division](https://cses.fi/problemset/task/1623) | [`apple_division.cpp`](<Introductory Problems/apple_division.cpp>) |
 | 17 | [Chessboard and Queens](https://cses.fi/problemset/task/1624) | [`chessboard_and_queens.cpp`](<Introductory Problems/chessboard_and_queens.cpp>) |
-| 18 | [Raab Game I](https://cses.fi/problemset/task/3399) | [`Raab_game_I.cpp`](<Introductory Problems/Raab_game_I.cpp>) |
+| 18 | [Raab Game I](https://cses.fi/problemset/task/3399) | [`raab_game_1.cpp`](<Introductory Problems/raab_game_1.cpp>) |
 | 19 | [Mex Grid Construction](https://cses.fi/problemset/task/3419) | [`mex_grid_construction.cpp`](<Introductory Problems/mex_grid_construction.cpp>) |
 | 20 | [Knight Moves Grid](https://cses.fi/problemset/task/3217) | [`knight_moves_grid.cpp`](<Introductory Problems/knight_moves_grid.cpp>) |
-| 21 | [Grid Coloring I](https://cses.fi/problemset/task/3311) | [`grid_coloring.cpp`](<Introductory Problems/grid_coloring.cpp>) |
+| 21 | [Grid Coloring I](https://cses.fi/problemset/task/3311) | [`grid_coloring_1.cpp`](<Introductory Problems/grid_coloring_1.cpp>) |
 | 22 | [Digit Queries](https://cses.fi/problemset/task/2431) | [`digit_queries.cpp`](<Introductory Problems/digit_queries.cpp>) |
 | 23 | [String Reorder](https://cses.fi/problemset/task/1743) | [`string_reorder.cpp`](<Introductory Problems/string_reorder.cpp>) |
 | 24 | [Grid Path Description](https://cses.fi/problemset/task/1625) | [`grid_path_description.cpp`](<Introductory Problems/grid_path_description.cpp>) |
@@ -55,7 +55,6 @@ My C++17 solutions to the [CSES Problem Set](https://cses.fi/problemset/), a wel
 | 9 | [Stick Lengths](https://cses.fi/problemset/task/1074) | [`stick_lengths.cpp`](<Sorting and Searching/stick_lengths.cpp>) |
 | 10 | [Missing Coin Sum](https://cses.fi/problemset/task/2183) | [`missing_coin_sum.cpp`](<Sorting and Searching/missing_coin_sum.cpp>) |
 | 11 | [Collecting Numbers](https://cses.fi/problemset/task/2216) | [`collecting_numbers.cpp`](<Sorting and Searching/collecting_numbers.cpp>) |
-| 12 | [Collecting Numbers II](https://cses.fi/problemset/task/2217) | [`collecting_numbers_2.cpp`](<Sorting and Searching/collecting_numbers_2.cpp>) |
 
 ## Build
 
@@ -66,4 +65,4 @@ make                            # compiles every solution into build/
 
 The solutions use `<bits/stdc++.h>`, so they need GCC, as on the CSES judge. On macOS, `brew install gcc` and run `make CXX=g++-15` (or whichever version you have). CI compiles every solution on each push.
 
-[`unfinished/`](unfinished/) holds drafts of a few non-CSES practice problems that are still in progress.
+[`unfinished/`](unfinished/) holds drafts that are still in progress: [Collecting Numbers II](https://cses.fi/problemset/task/2217) and a few non-CSES practice problems. `make` skips this folder.
