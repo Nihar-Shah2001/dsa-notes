@@ -10,7 +10,6 @@ int main(){
     int n = s.length();
     int k=-1;
     int max_freq = -1;
-    bool tried = false;
     string result;
 
     for(int i=0; i < n ;i++){

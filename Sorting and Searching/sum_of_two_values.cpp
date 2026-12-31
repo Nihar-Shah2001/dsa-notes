@@ -30,7 +30,7 @@ int main(){
             j--;
         }
     }
-    int index1, index2;
+    int index1 = 0, index2 = 0;
     bool val1found = false, val2found = false;
     if(found){
         for (int i =0 ; i < n; i++){

@@ -8,7 +8,7 @@ int main(){
         v.push_back(i);
     }
 
-    if(n==2 | n==3){
+    if(n==2 || n==3){
         cout<<"NO SOLUTION";
     }
     else{

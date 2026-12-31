@@ -8,8 +8,6 @@ int main(){
         v.at(c-'A') += 1;
     }
 
-    char evenchar;
-
     int odd=0;
     for(int i=0;i<26;i++){
         if(v.at(i)%2!=0){
