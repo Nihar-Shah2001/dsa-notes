@@ -1,6 +1,6 @@
 # DSA Notes
 
-My notes on data structures and algorithms in C++, organized by problem-solving pattern and written in [Obsidian](https://obsidian.md).
+My notes on data structures and algorithms in C++, organized by problem-solving pattern and written in [Obsidian](https://obsidian.md), together with my solutions to the [CSES Problem Set](https://cses.fi/problemset/).
 
 ## How to read
 
@@ -17,6 +17,7 @@ git clone https://github.com/Nihar-Shah2001/dsa-notes.git
 - [STL](STL/STL.md)
 - [Patterns](Patterns)
 - [Pattern template](Templates/Pattern.md)
+- [CSES solutions](CSES/): C++17 solutions with a progress table; `make -C CSES` builds them all
 
 ## Adding a note
 
