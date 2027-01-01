@@ -258,3 +258,4 @@ void string_operations()
 - [[Ransom Note]]: range-for over two `string`s, with the `size()` comparison used as a quick reject and `c - 'a'` as the letter index.
 - [[Isomorphic Strings]]: `const string&` parameters, a `size_t` index loop, and `static_cast<int>(i)` when storing the position.
 - [[Palindrome Number]]: the first versions used `to_string(x)` and `std::equal(s.begin(), s.begin() + s.size() / 2, s.rbegin())`; the saved solution needs no string.
+- [[Summary Ranges]]: `to_string(int)` builds each number, and `+` joins `"a->b"`; the ternary builds a range string in one expression pushed to a `vector<string>`.

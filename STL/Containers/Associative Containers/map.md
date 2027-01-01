@@ -5,7 +5,7 @@ tags:
   - stl
   - map
 ---
-# map
+	# map
 
 - The `std::map` class is an [associative container](https://en.cppreference.com/w/cpp/container/map "cpp/container/map") that stores unique keys, each with a mapped value, sorted by key. Search, insertion and removal are O(log n), and iteration visits the keys in ascending order.
 - Implementation: a self-balancing binary search tree (red-black) whose nodes hold a `std::pair<const Key, T>`. Nodes never move, so iterators and references survive inserts and erases of other elements. The key is `const` so it cannot be changed in place.

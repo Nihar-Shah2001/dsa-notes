@@ -267,3 +267,4 @@ void hash_policy()
 - [[Word Pattern]]: `unordered_map<string_view, int>` of the last position of each word. `operator[]` inserts `0` for a new word, which is exactly the "not seen" value.
 - [[Two Sum]]: `unordered_map<int, int>` from a value to its index, with `reserve(n)` before the loop and `emplace` after the lookup so an element is never paired with itself.
 - [[Contains Duplicate II]]: first version stored the last index of each value; the saved solution needs only a set, so space is `O(min(n, k))` instead of `O(n)`.
+- [[Copy List with Random Pointer]]: a map `Node* -> Node*` from each original node to its copy, filled while copying and read to set `random`. The saved solution avoids it by weaving the copies into the list, for `O(1)` extra space.

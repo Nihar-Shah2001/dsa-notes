@@ -14,3 +14,4 @@ Topics and subtopics I have explored, in study order. Each topic page lists its 
 - [[Binary Search]]
 - [[Stacks]]
 - [[Trees]]
+- [[Linked List]]

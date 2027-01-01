@@ -14,23 +14,23 @@ Family: [[Sequence Containers]].
 
 ## Functions and their Complexity
 
-| Function                                         | Time                                                                                       |
-| ------------------------------------------------ | ------------------------------------------------------------------------------------------ |
-| default constructor                              | O(1)                                                                                       |
-| count, count and value, range, `initializer_list` constructors | O(n)                                                                         |
-| copy constructor                                 | O(n)                                                                                       |
-| move constructor                                 | O(1)                                                                                       |
-| `operator[]`, `at`, `front`, `back`, `data`      | O(1)                                                                                       |
-| `empty`, `size`, `capacity`          | O(1)                                                                                       |
-| `reserve`                       | O(n) (only when they reallocate)                                                           |
-| `push_back`, `emplace_back`                      | O(1) amortized (a full buffer is copied into one about twice as big, so the O(n) copy is spread over n pushes; worst single call is O(n)) |
-| `pop_back`                                       | O(1)                                                                                       |
-| `insert`, `emplace`                              | O(n) (shifts the tail; O(1) amortized at the end)                                          |
-| `erase`                                          | O(n) (shifts the tail; O(1) for the last element)                                          |
-| `resize`, `clear`                                | O(n)                                                                                       |
-| `swap` (member and `std::swap`)                  | O(1)                                                                                       |
-| `==` `!=` `<` `<=` `>` `>=`      | O(n), lexicographic                                                                        |
-| `std::erase`, `std::erase_if` (C++20)            | O(n)                                                                                       |
+| Function                                                       | Time                                                                                                                                      |
+| -------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------- |
+| default constructor                                            | O(1)                                                                                                                                      |
+| count, count and value, range, `initializer_list` constructors | O(n)                                                                                                                                      |
+| copy constructor                                               | O(n)                                                                                                                                      |
+| move constructor                                               | O(1)                                                                                                                                      |
+| `operator[]`, `at`, `front`, `back`, `data`                    | O(1)                                                                                                                                      |
+| `empty`, `size`, `capacity`                                    | O(1)                                                                                                                                      |
+| `reserve`                                                      | O(n) (only when they reallocate)                                                                                                          |
+| `push_back`, `emplace_back`                                    | O(1) amortized (a full buffer is copied into one about twice as big, so the O(n) copy is spread over n pushes; worst single call is O(n)) |
+| `pop_back`                                                     | O(1)                                                                                                                                      |
+| `insert`, `emplace`                                            | O(n) (shifts the tail; O(1) amortized at the end)                                                                                         |
+| `erase`                                                        | O(n) (shifts the tail; O(1) for the last element)                                                                                         |
+| `resize`, `clear`                                              | O(n)                                                                                                                                      |
+| `swap` (member and `std::swap`)                                | O(1)                                                                                                                                      |
+| `==` `!=` `<` `<=` `>` `>=`                                    | O(n), lexicographic                                                                                                                       |
+| `std::erase`, `std::erase_if` (C++20)                          | O(n)                                                                                                                                      |
 
 ## Iterator and Reference Invalidation
 
